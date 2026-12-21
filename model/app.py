@@ -2,6 +2,8 @@ import streamlit as st
 import pandas as pd
 import joblib
 
+import utils.transport
+import utils.session
 # Load the model
 model = joblib.load(r'C:\Users\chach\OneDrive\Documents\try\aicte_internship\week3\forecasting_co2_emmision.pkl')
 
